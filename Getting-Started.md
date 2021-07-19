@@ -1,6 +1,6 @@
 # Requirements
 * Visual Studio Code
-* Java (Programming Language), JDK.
+* JDK (Java Development Kit).
 * Wampserver
 
 ## Wampserver
