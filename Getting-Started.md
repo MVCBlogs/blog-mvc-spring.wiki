@@ -42,7 +42,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 ## JDK (Java Development KIT)
 
-Download version 11 or higher -> https://www.oracle.com/co/java/technologies/javase-downloads.html, it's necessary to have an Oracle Account, if you don't have any, Visual Studio Code will provide an option to download JDK (See [How to Use](https://github.com/MVCBlogs/blog-mvc-django/wiki/How-to-Use)).
+Download version 11 or higher -> https://www.oracle.com/co/java/technologies/javase-downloads.html, it's necessary to have an Oracle Account, if you don't have any, Visual Studio Code will provide an option to download JDK (See [How to Use](https://github.com/MVCBlogs/blog-mvc-spring/wiki/How-to-Use)).
 
 ## Visual Studio Code
 
